@@ -1,0 +1,21 @@
+Validation du TP React / Apollo Client / Spring GraphQL
+-------------------------------------------------------
+Environnement de test : Node.js 24.24.0, npm 11.21.3, Java 21, Maven 3.9.9, Chromium.
+Backend : 10 tests JUnit, 0 échec, 0 erreur. BUILD SUCCESS.
+Frontend : npm run build (CI=true), compilation réussie.
+Interface : scénario Playwright exécuté contre le backend réel H2 et le serveur CRA.
+30 requêtes GraphQL observées ; 10 opérations distinctes réussies :
+  AddTransaction, DeleteCompte, GetAllComptes, GetAllTransactions,
+  GetCompteById, GetCompteByType, GetCompteTransactions, GetTotalSolde,
+  GetTransactionStats, SaveCompte.
+Vérifications :
+  - comptes initiaux : 1 500 € + 3 000 € = 4 500 € ;
+  - création du compte n°3 à 1 500 € ;
+  - dépôt de 500 € sur compte n°1 : solde 2 000 € ;
+  - retrait de 200 € : solde 1 800 €, historique de 2 opérations ;
+  - total des soldes avant suppression : 6 300 € ;
+  - consultation des détails et filtrage ;
+  - retrait de 99 999 € refusé : solde et historique inchangés ;
+  - compte n°3 supprimé après confirmation ;
+  - aucun échec JavaScript non géré.
+Captures PNG réelles produites par Chromium, non simulées.

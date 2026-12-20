@@ -1,0 +1,16 @@
+.app-header {
+  background: #123547;
+  box-shadow: 0 1px 5px rgba(18, 53, 71, .12);
+}
+.brand-symbol {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #d9f1ec;
+  color: #126a60;
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -1px;
+}
