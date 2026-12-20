@@ -108,6 +108,7 @@ npm run build
 
 Test end-to-end (facultatif) : installer Python Playwright et son navigateur (`pip install playwright`, `playwright install chromium`), démarrer les deux services avec une base H2 fraîche puis lancer `python validation/test_interface.py`. Ce script utilise les vrais formulaires et requêtes de l'application et crée des captures PNG dans `captures/`. Il ajoute un compte de test, réalise un dépôt/retrait, vérifie l'historique, le refus d'un retrait invalide, le filtre et la suppression d'un compte sans opérations. Redémarrer le backend avant de relancer le scénario.
 
-## Note importante
+<img width="912" height="543" alt="image" src="https://github.com/user-attachments/assets/cb08bf55-2e88-480c-a5eb-42b8e46bed27" />
+<img width="702" height="562" alt="image" src="https://github.com/user-attachments/assets/5fbeb418-fb9f-4398-82c4-31a6a255e8c9" />
 
-Il s'agit d'une application de TP sans authentification ni autorisations bancaires, non destinée à une utilisation réelle. H2 est volatile : les modifications sont perdues à l'arrêt du serveur. Pour un déploiement de production, configurer un proxy HTTPS vers l'API et une sécurité adaptée ; le proxy de CRA n'existe que pendant le développement.
+
